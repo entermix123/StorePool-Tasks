@@ -1,0 +1,29 @@
+*1) Counting*
+
+As input to your program, there is a binary file containing 1 billion 32-bit integer numbers,
+stored as uint32_t. The size of the file is 4,000,000,000 bytes.
+
+а) count the unique numbers. For example:
+given input -> output
+0x100 0x100 0xfff 0xfff -> 2 unique numbers
+0x100 0x100 0x100 0x100 -> 1 unique number
+0x100 0x100 0x800 0xfff -> 3 unique numbers
+
+b) count how many numbers are seen ONLY once. For example:
+given input -> output
+0x100 0x100 0xfff 0xfff -> 0 numbers seen only once
+0x100 0x100 0x100 0x100 -> 0 numbers seen only once
+0x100 0x100 0x800 0xfff -> 2 numbers seen only once
+
+
+Solutions Comparison
+                    C++                      Python + NumPy                  Pure Python
+-------------------------------------------------------------------------------------------
+Speed               ~5–15 sec                ~60–120 sec                     Hours
+-------------------------------------------------------------------------------------------
+Memory control      Exact                    Approximate                     Poor
+-------------------------------------------------------------------------------------------
+Bitmap efficiency   Full control             Awkward                         Unusable
+-------------------------------------------------------------------------------------------
+Code complexity     Moderate                 Low–Moderate                    Low
+-------------------------------------------------------------------------------------------

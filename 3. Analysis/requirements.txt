@@ -1,0 +1,4 @@
+3. Analysis
+At https://quiz.storpool.com/bigf.json.bz2 there is a compressed JSON fine. In it are described
+disks with their model and serial number. Count how many models there are and how many
+times each one is present.

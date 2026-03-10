@@ -1,0 +1,19 @@
+2. Fizzbuzz
+The standard fizzbuzz task, with a catch:
+Write a program that outputs the numbers from 1 to 100. If the number is divisible by 3, instead
+of it print “A”, if it’s divisible by 5 - “B”, if it’s divisible by 15 - “AB”. The catch is to write it without
+any conditionals/ifs, including for/while loops.
+
+
+Summary
+
+Trick                       Python                          C++  
+------------------------------------------------------------------------------------------
+Boolean as indexa           [not i%3]                       a[n%3 == 0]
+------------------------------------------------------------------------------------------
+Avoid loop                  Generator expression            integer_sequence + fold
+------------------------------------------------------------------------------------------
+Avoid if for fallback       or str(i)                       printf("%.*s", width, ...)
+------------------------------------------------------------------------------------------
+
+Both solutions have zero if/else, zero for/while, zero ternary operators — all branching is encoded as arithmetic on boolean values.
